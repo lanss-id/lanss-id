@@ -50,12 +50,12 @@ Government and freelance work taught me the deeper constraints. Solo side projec
 <br>
 
 <!-- AUTO:ACTIVITY:START -->
-- Nov 16, 2026: pushed 1 commit to [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
-- Nov 13, 2026: pushed 1 commit to [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
-- Nov 13, 2026: created a branch in [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
-- Nov 13, 2026: merged pull request [#18](https://github.com/lanss-id/repro-doctor/pull/18) in [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
-- Nov 13, 2026: closed pull request [#17](https://github.com/lanss-id/repro-doctor/pull/17) in [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
-- Nov 13, 2026: opened pull request [#18](https://github.com/lanss-id/repro-doctor/pull/18) in [lanss-id/repro-doctor](https://github.com/lanss-id/repro-doctor).
+- Nov 30, 2026: merged pull request [#12](https://github.com/lanss-id/simple-portofolio/pull/12) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Nov 30, 2026: opened pull request [#12](https://github.com/lanss-id/simple-portofolio/pull/12) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Nov 30, 2026: merged pull request [#11](https://github.com/lanss-id/simple-portofolio/pull/11) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Nov 30, 2026: opened pull request [#11](https://github.com/lanss-id/simple-portofolio/pull/11) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Nov 30, 2026: merged pull request [#10](https://github.com/lanss-id/simple-portofolio/pull/10) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Nov 30, 2026: opened pull request [#10](https://github.com/lanss-id/simple-portofolio/pull/10) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
 <!-- AUTO:ACTIVITY:END -->
 
 </details>
