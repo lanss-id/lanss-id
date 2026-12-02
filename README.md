@@ -53,9 +53,9 @@ Government and freelance work taught me the deeper constraints. Solo side projec
 - Dec 1, 2026: pushed 1 commit to [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
 - Dec 1, 2026: created a branch in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
 - Nov 30, 2026: pushed 1 commit to [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
+- Dec 1, 2026: pushed 1 commit to [lanss-id/cal.diy](https://github.com/lanss-id/cal.diy).
 - Nov 30, 2026: created a branch in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
 - Nov 29, 2026: pushed 1 commit to [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
-- Nov 30, 2026: merged pull request [#13](https://github.com/lanss-id/simple-portofolio/pull/13) in [lanss-id/simple-portofolio](https://github.com/lanss-id/simple-portofolio).
 <!-- AUTO:ACTIVITY:END -->
 
 </details>
